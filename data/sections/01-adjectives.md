@@ -68,23 +68,26 @@ Adjectives with a regular plural form add **-s** to the masculine or feminine si
 | un beau garçon; un nouveau tableau | des beaux garçons; des nouveaux tableaux |
 | une belle maison; une nouvelle voiture | de belles maisons; des nouvelles voitures |
 
-**Note:** The indefinite article **des** often changes to **de** when followed by a plural adjective + plural noun.
+**Note:** The indefinite article **des** should change to **de** when followed by a plural adjective + plural noun.
 
 | | |
 | :---- | :---- |
 | de bons amis | de jolies femmes |
 
-However, this usage is currently undergoing change, and **des** is commonly used in conversational French:
+However, this usage is currently undergoing change, and **des** is used in current conversational French:
 
 - J'ai **des** bons amis.
 
 ### Exceptions
 
-3. Adjectives depicting qualified colors do **not** agree with the nouns they modify.
-   - des cheveux **châtain foncé** (dark brown)
-   - des cheveux **châtain clair** (light brown)
-4. Adjectives of color that are nouns (orange, citron, crème, marron, etc.) do **not** agree with the nouns they modify.
-   - des rideaux **crème**
+1. Adjectives depicting qualified colors do **not** agree with the nouns they modify.
+
+- des cheveux **châtain foncé** (dark brown)
+- des cheveux **châtain clair** (light brown)
+
+2. Adjectives of color that are nouns (orange, citron, crème, marron, etc.) do **not** agree with the nouns they modify.
+
+- des rideaux **crème**
 
 ## 3. Position of adjectives
 
@@ -94,7 +97,7 @@ However, this usage is currently undergoing change, and **des** is commonly used
 | :---- | :---- |
 | un homme amusant; trois copains agréables; une femme élégante | a *funny* man; three *nice* friends; an *elegant* woman |
 
-2. A few adjectives are exceptions and usually precede the noun.
+2. A few adjectives are exceptions to this rule: they precede the noun.
 
 | Adjective | English |
 | :---- | :---- |

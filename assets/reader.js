@@ -60,12 +60,13 @@
         }
         output.push(`<ul>${items.join("")}</ul>`);
       } else if (/^\d+\. /.test(lines[index])) {
+        const start = parseInt(lines[index], 10);
         const items = [];
         while (index < lines.length && /^\d+\. /.test(lines[index])) {
           items.push(`<li>${inline(lines[index].replace(/^\d+\. /, ""))}</li>`);
           index += 1;
         }
-        output.push(`<ol>${items.join("")}</ol>`);
+        output.push(`<ol start="${start}">${items.join("")}</ol>`);
       } else if (lines[index].trim()) {
         output.push(`<p>${inline(lines[index])}</p>`);
         index += 1;
@@ -102,8 +103,7 @@
       `**Describe the correction:**\n\n` +
       `<!-- Quote the text, explain the correction, and identify its location. -->`
     );
-    const labels = encodeURIComponent("repair-lesson");
-    return `https://github.com/${REPO}/issues/new?title=${title}&body=${body}&labels=${labels}`;
+    return `https://github.com/${REPO}/issues/new?title=${title}&body=${body}`;
   }
 
   function buildToolbar(lesson) {
