@@ -5,6 +5,8 @@ A French grammar review book in Markdown, and the site that shows it at
 
 - `sections/`: the 43 sections as scanned (OCR). These are the source; don't edit them.
 - `data/sections/`: the sections checked and laid out cleanly so far, listed in `index.json`.
+- `curriculum/`: one teaching unit per section (key points, book examples, a 50-minute plan, a quiz),
+  checked against the book by `scripts/check_curriculum.py`. Start at [curriculum/README.md](curriculum/README.md).
 - `teacher/`: a one-page [dashboard](https://hf7y.com/french-textbook/teacher/) for
   today's focus and after-class notes. It saves in the browser only.
 
